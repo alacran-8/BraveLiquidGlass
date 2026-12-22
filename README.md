@@ -22,7 +22,7 @@ You only do this once. From then on it starts with Windows, waits in the backgro
 
 **Settings:** open **Brave Liquid Glass** from the Start menu. You can change the glass strength, window corners, colour, sound pulse and rendering, or turn off automatic start.
 
-**Black background, as in the picture:** in the same menu choose **Add the black theme...** and follow the three steps. Brave only accepts themes from outside the store by hand.
+**Theme:** no theme is needed, the glass looks great on Brave's default dark theme. For the black background in the picture, in the same menu choose **Add the black theme...** and follow the three steps. Brave only accepts themes from outside the store by hand.
 
 **Remove:** Windows Settings > Apps > Brave Liquid Glass. If you added the black theme, remove it in Brave's settings.
 
@@ -38,7 +38,7 @@ It reads the colours of the visible page from the screen, in memory only. It rea
 
 ## Good to know
 
-- Tested on Windows 11 with dark themes. Light themes, picture themes and vertical tabs are not tested yet.
+- Tested on Windows 11 with Brave's default theme in dark mode and with the black theme. Light mode, picture themes and vertical tabs are not tested yet.
 - Only the Brave window in front has glass.
 
 ## Glass new tab page (optional)
@@ -55,7 +55,7 @@ Windows'ta Brave tarayıcısı için sıvı cam (liquid glass) görünümü. Aç
 
 **Kurulum:** [BraveLG.exe](https://github.com/alacran-8/BraveLiquidGlass/releases/latest/download/BraveLG.exe) dosyasını indir, aç, **Evet** de. Dosya imzasız olduğu için Windows uyarı gösterebilir: **Ek bilgi**, sonra **Yine de çalıştır**. Bunu yalnız bir kez yaparsın. Sonra Windows ile başlar, arkada bekler ve Brave açılınca görünür. Görev çubuğunda simgesi olmaz, yönetici izni istemez.
 
-**Ayarlar:** Başlat menüsünden **Brave Liquid Glass**'ı aç. Resimdeki siyah zemin için aynı menüde **Siyah temayı ekle...** de ve üç adımı izle.
+**Ayarlar:** Başlat menüsünden **Brave Liquid Glass**'ı aç. Tema gerekmez, Brave'in varsayılan koyu temasında çok iyi görünür. Resimdeki siyah zemini istersen aynı menüde **Siyah temayı ekle...** de ve üç adımı izle.
 
 **Performans:** **Çizim > Ekran kartı** işlemci kullanımını azaltır ve ekranın tam hızında çalışır, ama yaklaşık 35 MB fazla bellek ister. Tam ekran oyun ya da video Brave'in ekranını kaplayınca cam, sen çıkana kadar durur.
 
