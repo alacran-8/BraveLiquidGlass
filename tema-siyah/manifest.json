@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Brave Liquid Glass Black",
+  "version": "1.0",
+  "description": "Black background for Brave Liquid Glass.",
+  "theme": {
+    "colors": {
+      "frame": [0, 0, 0],
+      "frame_inactive": [0, 0, 0],
+      "toolbar": [0, 0, 0],
+      "tab_text": [255, 255, 255],
+      "tab_background_text": [165, 165, 172],
+      "bookmark_text": [225, 225, 230],
+      "toolbar_button_icon": [215, 215, 220],
+      "omnibox_background": [10, 10, 12],
+      "omnibox_text": [245, 245, 247],
+      "ntp_background": [0, 0, 0],
+      "ntp_text": [245, 245, 247]
+    }
+  }
+}

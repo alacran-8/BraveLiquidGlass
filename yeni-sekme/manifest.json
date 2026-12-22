@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Brave Liquid Glass New Tab",
+  "version": "1.0",
+  "description": "New tab page with glass panels that bend light.",
+  "icons": { "128": "ikon.png" },
+  "permissions": ["topSites", "search", "favicon"],
+  "chrome_url_overrides": { "newtab": "index.html" }
+}
